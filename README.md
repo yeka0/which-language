@@ -178,3 +178,5 @@ This entire movement was ignited by a single, powerful question: *Which Programm
 We proudly stand alongside other incredible benchmarking initiatives:
 - [AutoCodeBench](https://autocodebench.github.io)
 - [LiveCodeBench](https://livecodebench.github.io)
+## Yazılım Gereksinim Belgesi (SPEC) Güncellemesi
+* Gereksinim: Sistem, kullanıcı hatalı veri türü girdiğinde (örneğin telefon numarası yerine harf girmesi) programın çökmesini engellemeli ve kullanıcıya uyarı mesajı göstermelidir.
